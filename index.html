@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio | Patnaree ch.</title>
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;600&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body style="font-family: 'Kanit', sans-serif;">
+
+    <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#" style="color: #FF7F50;">PATNAREE.CH</a>
+            <div class="ms-auto">
+                <a href="#experience" class="nav-link fw-bold text-muted">Experience</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero-section py-5 position-relative overflow-hidden" style="background: linear-gradient(135deg, #ffb366 0%, #ffcc99 100%); min-height: 80vh; display: flex; align-items: center;">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-7 text-white text-center text-lg-start">
+                    <h2 class="display-6 fw-light mb-0">Hi! I'm</h2>
+                    <h1 class="display-2 fw-bold mb-4 text-custom-outline">Patnaree Chuenpranee</h1>
+                    <p class="lead mb-5 opacity-90" style="max-width: 600px;">
+                        Welcome to my personal website! This space is dedicated to showcasing my professional journey, creative projects, and the experiences I've gathered along the way.
+                    </p>
+                    <div class="d-flex justify-content-center justify-content-lg-start">
+                        <a href="https://drive.google.com/file/d/1l3xyFA1vOfsRyI_l0YSv1AqVfxSDAOUn/view?usp=sharing" target="_blank" class="btn btn-white-custom btn-lg rounded-pill shadow-lg resume-btn">
+                            View Resume
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-5 mt-5 mt-lg-0 text-center">
+                    <div class="image-wrapper">
+                        <img src="pic/me.png" alt="Patnaree" class="img-fluid rounded-custom shadow-lg main-profile-img">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="experience" class="py-5 bg-light">
+        <div class="container py-5 text-center">
+            <h2 class="display-4 fw-bold mb-2">My Experience</h2>
+            <div class="mx-auto mb-5" style="width: 80px; height: 5px; background: #FF7F50; border-radius: 10px;"></div>
+            
+            <div class="row g-4 justify-content-center">
+                <div class="col-md-4">
+                    <div class="card h-100 border-0 shadow-sm p-4 hover-card card-orange-gradient">
+                        <div class="circle-container mb-4 shadow-sm">
+                            <img src="pic/3.png" alt="Ux/Ui Design" class="img-fluid floating">
+                        </div>
+                        <h3 class="fw-bold mb-3 text-dark">UX/UI Design</h3>
+                        <p class="text-muted small mb-4">การออกแบบระบบที่เน้นประสบการณ์ผู้ใช้เป็นหลัก</p>
+                        <a href="uxui.html" class="btn btn-custom-orange rounded-pill py-2 mt-auto">ดูรายละเอียดเพิ่มเติม</a>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 border-0 shadow-sm p-4 hover-card card-yellow-gradient">
+                        <div class="circle-container mb-4 shadow-sm">
+                            <img src="pic/4.png" alt="Graphic Design" class="img-fluid floating" style="animation-delay: 0.5s;">
+                        </div>
+                        <h3 class="fw-bold mb-3 text-dark">Graphic Design</h3>
+                        <p class="text-muted small mb-4">สร้างสรรค์ผลงานด้านภาพและกราฟิกที่สวยงาม</p>
+                        <a href="graphic.html" class="btn btn-custom-orange rounded-pill py-2 mt-auto">ดูรายละเอียดเพิ่มเติม</a>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 border-0 shadow-sm p-4 hover-card card-green-gradient">
+                        <div class="circle-container mb-4 shadow-sm">
+                            <img src="pic/5.png" alt="Certificate" class="img-fluid floating" style="animation-delay: 1s;">
+                        </div>
+                        <h3 class="fw-bold mb-3 text-dark">Certificate</h3>
+                        <p class="text-muted small mb-4">การรับรองทักษะและความสำเร็จต่างๆ</p>
+                        <a href="certificate.html" class="btn btn-custom-orange rounded-pill py-2 mt-auto">ดูรายละเอียดเพิ่มเติม</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <style>
+
+        .btn-white-custom {
+    background: white;
+    color: #FF7F50 !important;
+    border: none;
+    transition: all 0.3s ease;
+}
+
+.btn-white-custom:hover {
+    background: #FFF5EE;
+    transform: translateY(-5px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.1) !important;
+}
+
+/* 2. ตัวหนังสือ Hero แบบมีขอบ (ปรับให้คมขึ้น) */
+.text-custom-outline {
+    color: #FDE96E;
+    -webkit-text-stroke: 1.5px #222;
+    text-shadow: 4px 4px 0px rgba(0,0,0,0.1);
+    letter-spacing: -1px;
+}
+
+/* 3. ตกแต่งการ์ดและ Gradient */
+.hover-card {
+    border-radius: 30px !important;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.hover-card:hover {
+    transform: translateY(-15px);
+    box-shadow: 0 25px 50px rgba(0,0,0,0.1) !important;
+}
+
+.card-orange-gradient { background: linear-gradient(to bottom, #FFC491, #fff); }
+.card-yellow-gradient { background: linear-gradient(to bottom, #F9F4C3, #fff); }
+.card-green-gradient { background: linear-gradient(to bottom, #A0E99E, #fff); }
+
+/* 4. รูปภาพ Profile เอียงๆ */
+.rounded-custom {
+    border: 12px solid white;
+    border-radius: 40px;
+    transform: rotate(3deg);
+    transition: all 0.5s ease;
+}
+
+.image-wrapper:hover .rounded-custom {
+    transform: rotate(0deg) scale(1.02);
+}
+
+/* 5. วงกลมไอคอน */
+.circle-container {
+    background: white !important; /* เปลี่ยนเป็นสีขาวล้วนเพื่อให้ไอคอนเด่น */
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* 6. Animation ขยับขึ้นลงเบาๆ */
+.floating {
+    animation: floating 3s ease-in-out infinite;
+}
+
+@keyframes floating {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-10px); }
+    100% { transform: translateY(0px); }
+}
+
+.btn-custom-orange {
+    background: #FF7F50;
+    border: none;
+    font-size: 0.9rem;
+    padding-left: 30px;
+    padding-right: 30px;
+}
+
+    </style>
+
+    <footer class="bg-white py-5 text-center border-top">
+        <p class="text-muted mb-0">© 2026 Patnaree Chuenpranee. All Rights Reserved.</p>
+    </footer>

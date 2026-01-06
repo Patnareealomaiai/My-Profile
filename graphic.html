@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Graphic Design | Patnaree ch.</title>
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;600&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/glightbox/dist/css/glightbox.min.css" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body style="font-family: 'Kanit', sans-serif; background-color: #fcfcfc;">
+
+    <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html" style="color: #FF7F50;">PATNAREE.CH</a>
+            <div class="ms-auto">
+                <a href="index.html" class="nav-link fw-bold text-muted small">← BACK TO HOME</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="py-5" style="background: linear-gradient(135deg, #ffb366 0%, #ffcc99 100%);">
+        <div class="container text-center text-white py-4">
+            <h1 class="display-4 fw-bold mb-2" style="text-shadow: 2px 2px 4px rgba(0,0,0,0.1);">Graphic Design</h1>
+            <p class="lead opacity-90">Creativity Projects</p>
+        </div>
+    </header>
+
+    <section class="py-5">
+        <div class="container">
+            <div class="row g-4 justify-content-center">
+                
+                <div class="col-md-8 col-lg-6">
+                    <div class="card h-100 border-0 shadow-sm custom-card">
+                        <a href="pic/Graphic (1).png" class="glightbox" data-gallery="gallery1">
+                            <div class="position-relative overflow-hidden">
+                                <img src="pic/Graphic (1).png" class="card-img-top img-zoom-graphic" alt="Graphic Portfolio">
+                            </div>
+                        </a>
+                        
+                        <div style="display:none;">
+                            <a href="pic/1.png" class="glightbox" data-gallery="gallery1"></a>
+                            <a href="pic/2.png" class="glightbox" data-gallery="gallery1"></a>
+                            <a href="pic/33.png" class="glightbox" data-gallery="gallery1"></a>
+                            <a href="pic/Add a heading.png" class="glightbox" data-gallery="gallery1"></a>
+                            <a href="pic/PPY Enterprice.jpg" class="glightbox" data-gallery="gallery1"></a>
+                            <a href="pic/แผ่น.png" class="glightbox" data-gallery="gallery1"></a>
+                            <a href="pic/พับ.png" class="glightbox" data-gallery="gallery1"></a>
+                            <a href="pic/วมมาให้แล้ว! 10 เมนูฮิตติดชาร์ต.png" class="glightbox" data-gallery="gallery1"></a>
+                        </div>
+
+                        <div class="card-body p-4 text-center">
+                            
+                            <h3 class="fw-bold h4 mb-3">Portfolio Collection</h3>
+                            <p class="text-muted mb-4">รวมผลงานการออกแบบสื่อประชาสัมพันธ์ โลโก้ และ Content สื่อออนไลน์</p>
+                            <div class="py-2 px-3 bg-light rounded-pill d-inline-block">
+                                <small class="text-secondary fw-bold"> คลิกที่รูปเพื่อดูทั้งหมด 8 ผลงาน</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div> </div>
+    </section>
+
+    <footer class="bg-white py-4 text-center border-top mt-5">
+        <p class="text-muted small mb-0">© 2026 Patnaree Chuenpranee. All Rights Reserved.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/glightbox/dist/js/glightbox.min.js"></script>
+    <script type="text/javascript">
+      const lightbox = GLightbox({
+        selector: '.glightbox',
+        touchNavigation: true,
+        loop: true,
+        width: '90vw',
+        height: 'auto'
+      });
+    </script>
+
+    <style>
+        /* ดีไซน์ล้อมาจากหน้า Index และ UXUI */
+        .custom-card {
+            transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+            border-radius: 30px !important;
+            overflow: hidden;
+            background-color: #ffffff;
+        }
+
+        .custom-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 25px 50px rgba(0,0,0,0.12) !important;
+        }
+
+        .img-zoom-graphic {
+            transition: transform 0.6s ease;
+            object-fit: contain; /* ใช้ contain เพื่อให้เห็นรูป Graphic ครบถ้วน */
+            background-color: #f8f8f8;
+            max-height: 450px;
+            width: 100%;
+        }
+
+        .custom-card:hover .img-zoom-graphic {
+            transform: scale(1.03);
+        }
+
+        /* Overlay ข้อความตอน Hover */
+        .position-relative.overflow-hidden::after {
+            content: "VIEW ALL WORKS";
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            background: rgba(255, 127, 80, 0.95);
+            color: white;
+            padding: 12px 24px;
+            border-radius: 50px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            opacity: 0;
+            transition: all 0.3s ease;
+            pointer-events: none;
+            letter-spacing: 1px;
+        }
+
+        .custom-card:hover .position-relative.overflow-hidden::after {
+            opacity: 1;
+        }
+
+        .badge {
+            font-size: 0.85rem;
+            padding: 0.6em 1.2em;
+        }
+    </style>
+</body>
+</html>
